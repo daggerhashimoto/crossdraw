@@ -1,0 +1,126 @@
+{
+  "endpoint": "https://api.jup.ag/swap/v1/quote",
+  "captured": 1797357677,
+  "sale": {
+    "inputMint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+    "inAmount": "16000000000",
+    "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "outAmount": "15999347955",
+    "otherAmountThreshold": "15999347955",
+    "swapMode": "ExactIn",
+    "slippageBps": 0,
+    "platformFee": null,
+    "priceImpactPct": "0.0002015628130324273051056926",
+    "routePlan": [
+      {
+        "swapInfo": {
+          "ammKey": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
+          "label": "Whirlpool",
+          "inputMint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+          "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "inAmount": "16000000000",
+          "outAmount": "15999347955",
+          "updateContextSlot": "481899362"
+        },
+        "percent": 100,
+        "bps": null
+      }
+    ],
+    "contextSlot": 481899384,
+    "timeTaken": 0.008278676,
+    "swapUsdValue": "15996.289874660560000",
+    "mostReliableAmmsQuoteReport": {
+      "info": {
+        "GVJfHJsvrsWZmVj2JVQ3KyY1n7azyi8Z2FdBPxucUe58": "Not found",
+        "BZtgQEyS6eXUXicYPHecYQ7PybqodXQMvkjUbP4R8mUU": "15978773397"
+      }
+    },
+    "longtailMarketQuoteReport": null,
+    "useIncurredSlippageForQuoting": null,
+    "useRewards": null,
+    "loadedLongtailToken": false,
+    "instructionVersion": null,
+    "transactionVersion": 0
+  },
+  "solo": {
+    "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "inAmount": "16002588311",
+    "outputMint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+    "outAmount": "16000000577",
+    "otherAmountThreshold": "16000000577",
+    "swapMode": "ExactIn",
+    "slippageBps": 0,
+    "platformFee": null,
+    "priceImpactPct": "0.0000008908047115084379088563",
+    "routePlan": [
+      {
+        "swapInfo": {
+          "ammKey": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
+          "label": "Whirlpool",
+          "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "outputMint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+          "inAmount": "15682536544",
+          "outAmount": "15680000110",
+          "updateContextSlot": "481899362"
+        },
+        "percent": 98,
+        "bps": null
+      },
+      {
+        "swapInfo": {
+          "ammKey": "H7o7KCr5n3whqcPsPkeCPWrzivKrarqzidD3kt8fijvB",
+          "label": "Deriverse",
+          "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "outputMint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+          "inAmount": "320051767",
+          "outAmount": "320343600",
+          "updateContextSlot": "481899384"
+        },
+        "percent": 2,
+        "bps": null
+      },
+      {
+        "swapInfo": {
+          "ammKey": "2w4A1eGyjRutakyFdmVyBiLPf98qKxNTC2LpuwhaCruZ",
+          "label": "Perena",
+          "inputMint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+          "outputMint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+          "inAmount": "160171800",
+          "outAmount": "160000246",
+          "updateContextSlot": "481899180"
+        },
+        "percent": 50,
+        "bps": null
+      },
+      {
+        "swapInfo": {
+          "ammKey": "E1m2emUUjz3AQEVKfwzohFqyxyJeXDG2ybimsuhNQnmx",
+          "label": "Raydium CLMM",
+          "inputMint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+          "outputMint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+          "inAmount": "160171800",
+          "outAmount": "160000221",
+          "updateContextSlot": "481899376"
+        },
+        "percent": 50,
+        "bps": null
+      }
+    ],
+    "contextSlot": 481899384,
+    "timeTaken": 0.00790268,
+    "swapUsdValue": "15996.304701110358078628064",
+    "mostReliableAmmsQuoteReport": {
+      "info": {
+        "8sjV1AqBFvFuADBCQHhotaRq5DFFYSjjg1jMyVWMqXvZ": "Not found",
+        "BZtgQEyS6eXUXicYPHecYQ7PybqodXQMvkjUbP4R8mUU": "16015118438",
+        "GVJfHJsvrsWZmVj2JVQ3KyY1n7azyi8Z2FdBPxucUe58": "Not found"
+      }
+    },
+    "longtailMarketQuoteReport": null,
+    "useIncurredSlippageForQuoting": null,
+    "useRewards": null,
+    "loadedLongtailToken": false,
+    "instructionVersion": null,
+    "transactionVersion": 0
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "cluster": "devnet",
+  "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+  "authority": "BGznBT5rgh4rZAsHgmbW1Eh2jwHRaCWaMeUgCQx6Vcev",
+  "mints": {
+    "py": "AaQC6jqB9Zs2qRiHguewpFEDnAnFB8N7GHaexhMcqN1g",
+    "us": "GYWcNMHQgRrN49UwcX7KLZ737oi89FeaHdMq7RKe5zd9",
+    "jl": "8pomTLF68E6aCPzGvqTruCoFy6S4tpnPkaRXgDZDRCPK"
+  },
+  "markets": {
+    "jlp": "3WetwjiULcThSv7XCu8krczaBYR6rh9hCsEFCo8PKSSP",
+    "main": "GAh1yJdNDzSRRg2KAeFZaa3tyLHU8A2Wsu3g52VkzQ7v"
+  },
+  "reserves": {
+    "py": "EmXGjcmaKb1iojjTCDCWC9xsSX1exWNDdt9422KQEXvH",
+    "us": "BFKBc9Z28fNs1vUVNynnkE3kdvk5BDdzYJkozZw9zpBz",
+    "jl": "27tcVgUutrdY44gFxRWCQjCSYEG3rfPYuaeACkSNPuy4",
+    "flash": "Bqu9BymyozttUBVCsyqijZEHvopN41e9qgWswngXY77N"
+  },
+  "oracles": {
+    "py": "Dpw1EAVrSB1ibxiDQyTAW6Zip3J4Btk2x4SgApQCeFbX",
+    "us": "Dpw1EAVrSB1ibxiDQyTAW6Zip3J4Btk2x4SgApQCeFbX",
+    "jl": "7UVimffxr9ow1uXYxsr4LHAcV58mLzhmwaeKvJ1pjLiE",
+    "flash": "Dpw1EAVrSB1ibxiDQyTAW6Zip3J4Btk2x4SgApQCeFbX"
+  },
+  "lut": "6TEgaeBSXM5RZJRZEwPuuX5rJZTDg2uMvNUZYcPYfjrF",
+  "proof": {
+    "setup": [
+      "2uPazkfjXdw5wooP8uqpT1zSEC8WWpGxeRNcx7c63UTn3aiPazuc6Dq3rT5p58GBi4FvgMQTWtBrDvR8fNBr4eDT",
+      "WTXMUq3oPczuBjFqnxdj5ZFfVWG3Bk8yv93FzxHQQKPPrZzXGRqD9Eab2qnkvrf8cBvx4ZyVCtfYjaEF4oj681V"
+    ],
+    "ordinary": {
+      "code": 6008,
+      "log": "Program log: AnchorError thrown in programs/klend/src/state/reserve.rs:1025. Error Code: InsufficientLiquidity. Error Number: 6008. Error Message: Insufficient liquidity available.",
+      "slot": 533437185
+    },
+    "signature": "4f4xdeLUxh81g6DTXF6A6CDkjRDvUGPc4EY4HNuSdscGf6stL55CDH8xyCJJreEsj3GBszMRopsPjHzYM2Zdsjg1",
+    "explorer": "https://explorer.solana.com/tx/4f4xdeLUxh81g6DTXF6A6CDkjRDvUGPc4EY4HNuSdscGf6stL55CDH8xyCJJreEsj3GBszMRopsPjHzYM2Zdsjg1?cluster=devnet",
+    "slot": 533437191,
+    "txBytes": 943,
+    "computeUnits": 360150,
+    "messageHash": "bf7d0b83688ea89265b83e429fc0f3a71afc8575bc81c0a314576305ed1e87e0",
+    "blockhash": "8JPoqq3pdWWuYX68UDSfny8UemLTjZQeThmAhPHeDeev",
+    "lender": "J4ZR5QPWopjSYxGGq4QMxJuuHM9Mc7kxZzzLoehQrVpD",
+    "borrower": "A5oXw5N5vWis9z4zDw9RJtx7mG1nxCB1DWLFrfw5AM9o",
+    "obligation": "24d9fEukMR4nEXEe27vyDJnLmrhGx4DfQ8iqUxxAbV79",
+    "preSlot": 533437186,
+    "postSlot": 533437205,
+    "pre": {
+      "lenderPYUSD": "0",
+      "lenderUSDC": "0",
+      "cPYUSD": "16000000000",
+      "borrowerPYUSD": "16000000000",
+      "borrowerUSDC": "0",
+      "vaultPY": "0",
+      "vaultUS": "968062386708",
+      "vaultMain": "1000000100000",
+      "feesMain": "0",
+      "collateralVault": "6000000000",
+      "collateralJLP": "2000000000",
+      "debtPYUSD": "16000000000",
+      "debtUSDC": "0",
+      "cashPYUSD": "0",
+      "cashUSDC": "968062386708",
+      "cashMain": "1000000100000"
+    },
+    "post": {
+      "lenderPYUSD": "0",
+      "lenderUSDC": "15968856646",
+      "cPYUSD": "0",
+      "borrowerPYUSD": "16000000000",
+      "borrowerUSDC": "0",
+      "vaultPY": "0",
+      "vaultUS": "952093530062",
+      "vaultMain": "1000000100000",
+      "feesMain": "0",
+      "collateralVault": "6000000000",
+      "collateralJLP": "2000000000",
+      "debtPYUSD": "0",
+      "debtUSDC": "15968856646",
+      "cashPYUSD": "0",
+      "cashUSDC": "952093530062",
+      "cashMain": "1000000100000"
+    },
+    "delta": {
+      "lenderPYUSD": "0",
+      "lenderUSDC": "15968856646",
+      "cPYUSD": "-16000000000",
+      "borrowerPYUSD": "0",
+      "borrowerUSDC": "0",
+      "vaultPY": "0",
+      "vaultUS": "-15968856646",
+      "vaultMain": "0",
+      "feesMain": "0",
+      "collateralVault": "0",
+      "collateralJLP": "0",
+      "debtPYUSD": "-16000000000",
+      "debtUSDC": "15968856646",
+      "cashPYUSD": "0",
+      "cashUSDC": "-15968856646",
+      "cashMain": "0"
+    }
+  }
+}

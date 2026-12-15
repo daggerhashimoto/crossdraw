@@ -1,0 +1,82 @@
+.dev-order {
+  align-self: start;
+  gap: 20px;
+}
+.dev-order button.primary,
+.dev-order button.secondary,
+.dev-wallet {
+  margin-top: 12px;
+}
+.dev-order .tools button {
+  margin: 0;
+}
+.devnet .between {
+  flex-wrap: wrap;
+}
+.dev-line {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+.dev-signature,
+.dev-order code {
+  display: flex;
+  margin: 14px 0;
+  color: var(--steel);
+  overflow-wrap: anywhere;
+  font: 12px/1.65 var(--mono);
+  align-items: start;
+}
+.dev-signature:hover {
+  color: var(--gold);
+}
+.dev-order code {
+  color: var(--ink);
+}
+.dev-markets {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin: 20px 0;
+}
+.dev-markets strong {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  font-size: 22px;
+  font-weight: 520;
+  letter-spacing: -0.5px;
+  margin: 4px 0;
+}
+.dev-markets[aria-busy="true"] strong small {
+  visibility: hidden;
+}
+@media (max-width: 1000px) {
+  .dev-markets strong {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+.devnet td {
+  white-space: normal;
+}
+.devnet td:last-child {
+  white-space: nowrap;
+  font-family: var(--mono);
+}
+.devnet .guide a {
+  justify-content: flex-start;
+}
+@media (max-width: 530px) {
+  .dev-markets {
+    grid-template-columns: 1fr;
+  }
+  .devnet .metrics {
+    gap: 6px;
+  }
+  .devnet .metrics b {
+    font-size: 12px;
+  }
+  .devnet td {
+    font-size: 11px;
+  }
+}

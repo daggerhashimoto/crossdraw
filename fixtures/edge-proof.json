@@ -1,0 +1,1431 @@
+{
+  "slot": 481894479,
+  "snapshotHash": "7d65ec3c34eaf320fe6825d253afbefe22ac8d5216710fe9d406a65307e945b9",
+  "q": "16000000000",
+  "dry": {
+    "stats": {
+      "utilization": 1.000008462328684,
+      "cash": "0",
+      "collateral": "20000000000",
+      "debt": "26026286211",
+      "oracleJLP": 3.152367758082104
+    },
+    "terms": {
+      "opportunityApy": 0.06,
+      "waitHours": 72,
+      "free": "0",
+      "collateralUnits": "20000000000",
+      "residualDebt": "10026286211",
+      "maxLtv": 0.7,
+      "maxDebtUsd": "16000000000",
+      "maxNewDebt": "16000000000",
+      "protocolLimit": "42943632266",
+      "oldApy": 0.11349086074653611,
+      "newApy": 0.05100023483128102,
+      "lenderFee": "10000",
+      "borrowerFee": "0"
+    },
+    "usReserve": {
+      "borrowedAmountSf": "16068476656618322359372941067377",
+      "totalSf": "17380449551466711688036960911156",
+      "curve": [
+        {
+          "utilizationRateBps": 0,
+          "borrowRateBps": 119
+        },
+        {
+          "utilizationRateBps": 9000,
+          "borrowRateBps": 412
+        },
+        {
+          "utilizationRateBps": 9500,
+          "borrowRateBps": 579
+        },
+        {
+          "utilizationRateBps": 10000,
+          "borrowRateBps": 1075
+        },
+        {
+          "utilizationRateBps": 10000,
+          "borrowRateBps": 1075
+        },
+        {
+          "utilizationRateBps": 10000,
+          "borrowRateBps": 1075
+        },
+        {
+          "utilizationRateBps": 10000,
+          "borrowRateBps": 1075
+        },
+        {
+          "utilizationRateBps": 10000,
+          "borrowRateBps": 1075
+        },
+        {
+          "utilizationRateBps": 10000,
+          "borrowRateBps": 1075
+        },
+        {
+          "utilizationRateBps": 10000,
+          "borrowRateBps": 1075
+        },
+        {
+          "utilizationRateBps": 10000,
+          "borrowRateBps": 1075
+        }
+      ]
+    },
+    "defaultU": "15968856646",
+    "ordinary": {
+      "mode": "dry",
+      "initialHash": "9ac6552d58bd42df05d2300ff23d26887fa012f40afa9619f991354234e30949",
+      "ordinaryRedeemError": "InsufficientLiquidity",
+      "log": "Program log: AnchorError thrown in programs/klend/src/state/reserve.rs:1053. Error Code: InsufficientLiquidity. Error Number: 6008. Error Message: Insufficient liquidity available.",
+      "code": 6008,
+      "cash": "0",
+      "amount": "16000000000"
+    },
+    "control": {
+      "mode": "dry",
+      "method": "loop",
+      "code": 6008,
+      "log": "Program log: AnchorError thrown in programs/klend/src/state/reserve.rs:1053. Error Code: InsufficientLiquidity. Error Number: 6008. Error Message: Insufficient liquidity available.",
+      "txBytes": 1115,
+      "accounts": 29,
+      "computeUnits": 30280
+    },
+    "flash": {
+      "mode": "dry",
+      "method": "flash",
+      "slot": 481894479,
+      "snapshotHash": "7d65ec3c34eaf320fe6825d253afbefe22ac8d5216710fe9d406a65307e945b9",
+      "initialHash": "9ac6552d58bd42df05d2300ff23d26887fa012f40afa9619f991354234e30949",
+      "messageHash": "88be7d2e34ef252fd3d01010fd59fdd31c03435ede1a73ff43f9735d16e0b606",
+      "commitment": "bb469c0a0d87cee1ffc74453baf4c762335fb6319cbf72c14e6ab05c62f4107e",
+      "transactionBase64": "ArI5pM5Jby6pbP0gkE7byClPBy4HICYp3PHvBnXvMm40J41PwLA6vSph/fYCM/1cm67nnuN/LJDBolX37vxH+AlDJbLamePyMjgeayQkRbyEmk4L1nrHnPEbrkzl2NvL3yy+wJQnm448BFnaDbEGQ4Wa8PXoUfD532i+Eii0uJgAgAIBCBAfoJF2V3ugttfTTbF3UTE91FS/BwsyCnTPITlofsIFYxtzlDVVJUmpASJOGgQV6yYCXmeIPyOlMEsz//rhZJPduL+Sjgc9MJJGMSF0lXIBLx/spAoQ6sT4Qfkqk8kOR3kYkJ3esa56VPHoY5ktCk9Wy6w6+xxhe/TjUVYPNlqEft6CyIWClBSbBew+MkYMh0oMdnNfmdv4haahCkpA41ApuXFwTD+fyWZk1vo2Pz8Xfhc/5YaDfUvIUoSkEbGicj6BbCYXzFveNsts9AQCixP25Xc1cOD++gbbkeRX+ImdQ66RSmCGdHez2GQszH9AzBhvu5ONtsNgOkkmNE7LDdu1AwZGb+UhFzL/7K26csOb57yM5bvF9xJrLEObOkAAAAAEsqyxEljM42gsQYuocv89+RECcS8VrxK2vmmzQ1sACHoo6fT2sbRZ+3pnz11iUH7iaDbqdPSoWOWoQDUII1OKBt324e51j94YQl285GzN2rYa/E2DuQ0n/r35KNihi/wqy7rHSTbiUiI68uJLjWgBxwwON1pf6bQG+5rFmRObKtiwEBdj0+UfEm5hVt6F3oxhMFm4RGjQ2j/ooqIlHMcBBt324ddloZPZy+FGzut5rBy0he1fWzeROoz1hX7/AKkFSlNamSkhBk0k6HFg2jh8fDW13bySu4HkH6hAQQVEja7rrUp5b8wuFdxMYGG0Xtmzc/Jq38eYyn0tjMWBgnGODwgABQLAXBUACQwACiEYGxkCGgkJHAsQh+c0pwc01MEAoKy5AwAAAAkGEB0JCQkMCALaiutPyRlmCQYRHQkJCR4IAtqK60/JGWYJBB0DERAIIYST5JfASFkJDgADHRAbEgILHAkJHw0REHSu1Uy0NdKQAKCsuQMAAAAJDAAdEB8bExIEAg4LHBDqdbV9uY7cHSSF6EYDAAAACQwACiEYGxkCGgkJHAsRuXUAy2D1tLoAoKy5AwAAAAEJBhAdCQkJDAgC2orrT8kZZgkGFB0JCQkMCALaiutPyRlmCQYRHQkJCR4IAtqK60/JGWYJBB0DERAIIYST5JfASFkJEAEDHR8UIBUWBQkOHAYXDREQoYCP9avHwgZGatG3AwAAAA8AQGJiNDY5YzBhMGQ4N2NlZTFmZmM3NDQ1M2JhZjRjNzYyMzM1ZmI2MzE5Y2JmNzJjMTRlNmFiMDVjNjJmNDEwN2UOBAUgBwEKDEZq0bcDAAAABgLrIaM7H8GGXCo5kdCjn4sSohL+NEk2Diw7ZMeQohFj+QgjFCUnCgwNEQYkBAETAgvT8m8ktJYT833e99Rg2MgAw63g5/ziJTmz83WheRGaXgPTUDcBAg==",
+      "topLevel": [
+        {
+          "index": 0,
+          "program": "ComputeBudget111111111111111111111111111111",
+          "discriminator": "02c05c1500"
+        },
+        {
+          "index": 1,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "87e734a70734d4c1"
+        },
+        {
+          "index": 2,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 3,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 4,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "218493e497c04859"
+        },
+        {
+          "index": 5,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "74aed54cb435d290"
+        },
+        {
+          "index": 6,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "ea75b57db98edc1d"
+        },
+        {
+          "index": 7,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "b97500cb60f5b4ba"
+        },
+        {
+          "index": 8,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 9,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 10,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 11,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "218493e497c04859"
+        },
+        {
+          "index": 12,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "a1808ff5abc7c206"
+        },
+        {
+          "index": 13,
+          "program": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+          "discriminator": "6262343639633061"
+        },
+        {
+          "index": 14,
+          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "discriminator": "0c466ad1b7030000"
+        }
+      ],
+      "signature": "b239a4ce496f2ea96cfd20904edbc8294f072e07202629dcf1ef0675ef326e34278d4fc0b03abd2a61fdf60233fd5c9baee79ee37f2c90c1a255f7eefc47f809",
+      "txBytes": 1135,
+      "accounts": 34,
+      "computeUnits": 362586,
+      "feeLamports": 10000,
+      "flashFee": 0,
+      "flashExitSuccess": true,
+      "forcedLastTransferRollback": false,
+      "pre": {
+        "cPYUSD": "14162511352",
+        "claimValue": "16099999998",
+        "cSupply": "986873305743",
+        "lenderPYUSD": "0",
+        "lenderUSDC": "0",
+        "borrowerPYUSD": "0",
+        "borrowerUSDC": "0",
+        "debtPYUSD": "26026286211",
+        "debtUSDC": "0",
+        "collateralJLP": "20000000000",
+        "collateralVault": "8489137399337",
+        "walletJLP": "0",
+        "cashPYUSD": "0",
+        "cashUSDC": "1138015507900",
+        "cashMain": "3334511527406",
+        "vaultPY": "0",
+        "vaultUS": "1138116507977",
+        "vaultMain": "3334511527406",
+        "queuePY": "0",
+        "queueUS": "0",
+        "queueMain": "0",
+        "feesMain": "0",
+        "feesUS": "51474",
+        "feesPY": "0",
+        "reservePYDebtSf": "1293452312908125202879330387470",
+        "reserveUSDebtSf": "16068476656618322359372941067377",
+        "mainDebtSf": "25656020675084930344694031209512"
+      },
+      "post": {
+        "cPYUSD": "87965908",
+        "claimValue": "99999998",
+        "cSupply": "972798760299",
+        "lenderPYUSD": "0",
+        "lenderUSDC": "15968856646",
+        "borrowerPYUSD": "0",
+        "borrowerUSDC": "0",
+        "debtPYUSD": "10026286211",
+        "debtUSDC": "15968856646",
+        "collateralJLP": "20000000000",
+        "collateralVault": "8489137399337",
+        "walletJLP": "0",
+        "cashPYUSD": "0",
+        "cashUSDC": "1122046651254",
+        "cashMain": "3334511527406",
+        "vaultPY": "0",
+        "vaultUS": "1122147651331",
+        "vaultMain": "3334511527406",
+        "queuePY": "0",
+        "queueUS": "0",
+        "queueMain": "0",
+        "feesMain": "0",
+        "feesUS": "51474",
+        "feesPY": "0",
+        "reservePYDebtSf": "1275005568834415651263330387470",
+        "reserveUSDebtSf": "16086887494849479727322743669873",
+        "mainDebtSf": "25656020675084930344694031209512"
+      },
+      "delta": {
+        "cPYUSD": "-14074545444",
+        "claimValue": "-16000000000",
+        "cSupply": "-14074545444",
+        "lenderPYUSD": "0",
+        "lenderUSDC": "15968856646",
+        "borrowerPYUSD": "0",
+        "borrowerUSDC": "0",
+        "debtPYUSD": "-16000000000",
+        "debtUSDC": "15968856646",
+        "collateralJLP": "0",
+        "collateralVault": "0",
+        "walletJLP": "0",
+        "cashPYUSD": "0",
+        "cashUSDC": "-15968856646",
+        "cashMain": "0",
+        "vaultPY": "0",
+        "vaultUS": "-15968856646",
+        "vaultMain": "0",
+        "queuePY": "0",
+        "queueUS": "0",
+        "queueMain": "0",
+        "feesMain": "0",
+        "feesUS": "0",
+        "feesPY": "0",
+        "reservePYDebtSf": "-18446744073709551616000000000",
+        "reserveUSDebtSf": "18410838231157367949802602496",
+        "mainDebtSf": "0"
+      },
+      "health": {
+        "factor": 2.0620133032272827,
+        "marginUsd": 26970.493104922207,
+        "collateralUsd": 63047.35516164208
+      },
+      "postRates": {
+        "PYUSD": {
+          "utilization": 1.0000085847624642,
+          "apr": 0.1075,
+          "apy": 0.11349086074653611
+        },
+        "USDC": {
+          "utilization": 0.925573728528324,
+          "apr": 0.0497416253284602,
+          "apy": 0.05099950963887647
+        }
+      },
+      "trace": [
+        "Program log: Instruction: FlashBorrowReserveLiquidity",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshObligation",
+        "Program log: Instruction: RepayObligationLiquidityV2",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: RedeemReserveCollateral",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: FlashRepayReserveLiquidity",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshObligation",
+        "Program log: Instruction: BorrowObligationLiquidityV2",
+        "Program log: RefreshObligationFarmsForReserve Debt",
+        "Program log: RefreshObligationFarmsForReserve amount 15968856646 slot 481894479",
+        "Program log: Instruction: SetStakeDelegated"
+      ],
+      "writable": [
+        "38TeU3kLgJdWa4F2r6p32BRWtok1JergWDeK2KnLbQ7k",
+        "DSBSkpV4kQGEdMnrhXZzxc3q4bHtKjQZhyLEU6W7f264",
+        "2etghZRGeVjghew5CiBoyJGi8VpcMz2iFhEBCiUGAvPP",
+        "FybB7N2yL9GYBhRjHs2EG6uf5XCGgTtB7uW7nqczrN3i",
+        "DUtkVNsrMpmKyHM3jdxZGuA9doqVh5bnKFPKAesC49TK",
+        "9iDEwZsawJAyDHqRREc5ioZTCToKsUAJKKYzpu2oA1kW",
+        "CkSSEfYMfZrDBmN9E6ErSd3X5v5JgFzwEheSjc71hmpY",
+        "FswUCVjvfAuzHCgPDF95eLKscGsLHyJmD6hzkhq26CLe",
+        "DdTmCCjv7zHRD1hJv3E8bpnSEQBzdKkzB1j9ApXX5QoP",
+        "5aeoJKE5beaV8uJJnWRbGYxRTRrZCJi4mGgmK8yPE1wr",
+        "FboVKpN3Wbxn2h2BA6YcT43ae4pR4kRmCjDeYVr83z77",
+        "Ga4rZytCpq1unD4DbEJ5bkHeUz9g3oh9AAFEi6vSauXp",
+        "GENey8es3EgGiNTM8H8gzA3vf98haQF8LHiYFyErjgrv",
+        "rywFxeqHfCWL5iGq9cDxutwiiR2TabZgzv8aRM1Lceq",
+        "B7nzBEuViVtaQN8iEhhtBY4gQSxBY38ms31DUWUx1bza",
+        "2gc9Dm1eB6UgVYFBUN9bWks6Kes9PbWSaPaa9DqyvEiN",
+        "Gm2itCNPBpBSSrgCA194pmErjwHAFVpvBBFvpdTF5LuJ",
+        "BcLJRx7GbyX2Jj8RFpYDnEE47Tm36wSskLnm7ALarEC1"
+      ]
+    },
+    "loop": null,
+    "rollback": {
+      "mode": "dry",
+      "method": "rollback",
+      "slot": 481894479,
+      "snapshotHash": "7d65ec3c34eaf320fe6825d253afbefe22ac8d5216710fe9d406a65307e945b9",
+      "initialHash": "9ac6552d58bd42df05d2300ff23d26887fa012f40afa9619f991354234e30949",
+      "messageHash": "23f9d523cfc56f2f53291640a038ddac78acbdb718460a4f4d718e91ec47d825",
+      "commitment": "73597e3e794c1b7d3732fc76d6ab1e4f6349ff289a8f9e10c6cc3554ad59b1d5",
+      "transactionBase64": "Ar/5WRSKV5RDTvGd9FD/lrxLl1Ssw7xSw4bMRA53Z2E81hbIdGxj1s2WUotSvxDYc9Zwt17HFuv6SI7pZlXCgwl6nYODyGSuXgal0jNLHCP9p6AWKbJEdGsg9v+RRRZjGNgpFe8dSxjTZKfDzsXWvMAx/lZHn6CgcTeXq/d/DB0DgAIBCBAfoJF2V3ugttfTTbF3UTE91FS/BwsyCnTPITlofsIFYxtzlDVVJUmpASJOGgQV6yYCXmeIPyOlMEsz//rhZJPduL+Sjgc9MJJGMSF0lXIBLx/spAoQ6sT4Qfkqk8kOR3kYkJ3esa56VPHoY5ktCk9Wy6w6+xxhe/TjUVYPNlqEft6CyIWClBSbBew+MkYMh0oMdnNfmdv4haahCkpA41ApuXFwTD+fyWZk1vo2Pz8Xfhc/5YaDfUvIUoSkEbGicj6BbCYXzFveNsts9AQCixP25Xc1cOD++gbbkeRX+ImdQ66RSmCGdHez2GQszH9AzBhvu5ONtsNgOkkmNE7LDdu1AwZGb+UhFzL/7K26csOb57yM5bvF9xJrLEObOkAAAAAEsqyxEljM42gsQYuocv89+RECcS8VrxK2vmmzQ1sACHoo6fT2sbRZ+3pnz11iUH7iaDbqdPSoWOWoQDUII1OKBt324e51j94YQl285GzN2rYa/E2DuQ0n/r35KNihi/wqy7rHSTbiUiI68uJLjWgBxwwON1pf6bQG+5rFmRObKtiwEBdj0+UfEm5hVt6F3oxhMFm4RGjQ2j/ooqIlHMcBBt324ddloZPZy+FGzut5rBy0he1fWzeROoz1hX7/AKkFSlNamSkhBk0k6HFg2jh8fDW13bySu4HkH6hAQQVEja7rrUp5b8wuFdxMYGG0Xtmzc/Jq38eYyn0tjMWBgnGODwgABQLAXBUACQwACiEYGxkCGgkJHAsQh+c0pwc01MEAoKy5AwAAAAkGEB0JCQkMCALaiutPyRlmCQYRHQkJCR4IAtqK60/JGWYJBB0DERAIIYST5JfASFkJDgADHRAbEgILHAkJHw0REHSu1Uy0NdKQAKCsuQMAAAAJDAAdEB8bExIEAg4LHBDqdbV9uY7cHSSF6EYDAAAACQwACiEYGxkCGgkJHAsRuXUAy2D1tLoAoKy5AwAAAAEJBhAdCQkJDAgC2orrT8kZZgkGFB0JCQkMCALaiutPyRlmCQYRHQkJCR4IAtqK60/JGWYJBB0DERAIIYST5JfASFkJEAEDHR8UIBUWBQkOHAYXDREQoYCP9avHwgZGatG3AwAAAA8AQDczNTk3ZTNlNzk0YzFiN2QzNzMyZmM3NmQ2YWIxZTRmNjM0OWZmMjg5YThmOWUxMGM2Y2MzNTU0YWQ1OWIxZDUOBAUgBwEKDEdq0bcDAAAABgLrIaM7H8GGXCo5kdCjn4sSohL+NEk2Diw7ZMeQohFj+QgjFCUnCgwNEQYkBAETAgvT8m8ktJYT833e99Rg2MgAw63g5/ziJTmz83WheRGaXgPTUDcBAg==",
+      "topLevel": [
+        {
+          "index": 0,
+          "program": "ComputeBudget111111111111111111111111111111",
+          "discriminator": "02c05c1500"
+        },
+        {
+          "index": 1,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "87e734a70734d4c1"
+        },
+        {
+          "index": 2,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 3,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 4,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "218493e497c04859"
+        },
+        {
+          "index": 5,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "74aed54cb435d290"
+        },
+        {
+          "index": 6,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "ea75b57db98edc1d"
+        },
+        {
+          "index": 7,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "b97500cb60f5b4ba"
+        },
+        {
+          "index": 8,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 9,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 10,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 11,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "218493e497c04859"
+        },
+        {
+          "index": 12,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "a1808ff5abc7c206"
+        },
+        {
+          "index": 13,
+          "program": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+          "discriminator": "3733353937653365"
+        },
+        {
+          "index": 14,
+          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "discriminator": "0c476ad1b7030000"
+        }
+      ],
+      "signature": "bff959148a5794434ef19df450ff96bc4b9754acc3bc52c386cc440e7767613cd616c8746c63d6cd96528b52bf10d873d670b75ec716ebfa488ee96655c28309",
+      "txBytes": 1135,
+      "accounts": 34,
+      "computeUnits": 362674,
+      "feeLamports": 10000,
+      "flashFee": 0,
+      "flashExitSuccess": false,
+      "forcedLastTransferRollback": true,
+      "pre": {
+        "cPYUSD": "14162511352",
+        "claimValue": "16099999998",
+        "cSupply": "986873305743",
+        "lenderPYUSD": "0",
+        "lenderUSDC": "0",
+        "borrowerPYUSD": "0",
+        "borrowerUSDC": "0",
+        "debtPYUSD": "26026286211",
+        "debtUSDC": "0",
+        "collateralJLP": "20000000000",
+        "collateralVault": "8489137399337",
+        "walletJLP": "0",
+        "cashPYUSD": "0",
+        "cashUSDC": "1138015507900",
+        "cashMain": "3334511527406",
+        "vaultPY": "0",
+        "vaultUS": "1138116507977",
+        "vaultMain": "3334511527406",
+        "queuePY": "0",
+        "queueUS": "0",
+        "queueMain": "0",
+        "feesMain": "0",
+        "feesUS": "51474",
+        "feesPY": "0",
+        "reservePYDebtSf": "1293452312908125202879330387470",
+        "reserveUSDebtSf": "16068476656618322359372941067377",
+        "mainDebtSf": "25656020675084930344694031209512"
+      },
+      "post": {
+        "cPYUSD": "14162511352",
+        "claimValue": "16099999998",
+        "cSupply": "986873305743",
+        "lenderPYUSD": "0",
+        "lenderUSDC": "0",
+        "borrowerPYUSD": "0",
+        "borrowerUSDC": "0",
+        "debtPYUSD": "26026286211",
+        "debtUSDC": "0",
+        "collateralJLP": "20000000000",
+        "collateralVault": "8489137399337",
+        "walletJLP": "0",
+        "cashPYUSD": "0",
+        "cashUSDC": "1138015507900",
+        "cashMain": "3334511527406",
+        "vaultPY": "0",
+        "vaultUS": "1138116507977",
+        "vaultMain": "3334511527406",
+        "queuePY": "0",
+        "queueUS": "0",
+        "queueMain": "0",
+        "feesMain": "0",
+        "feesUS": "51474",
+        "feesPY": "0",
+        "reservePYDebtSf": "1293452312908125202879330387470",
+        "reserveUSDebtSf": "16068476656618322359372941067377",
+        "mainDebtSf": "25656020675084930344694031209512"
+      },
+      "delta": {
+        "cPYUSD": "0",
+        "claimValue": "0",
+        "cSupply": "0",
+        "lenderPYUSD": "0",
+        "lenderUSDC": "0",
+        "borrowerPYUSD": "0",
+        "borrowerUSDC": "0",
+        "debtPYUSD": "0",
+        "debtUSDC": "0",
+        "collateralJLP": "0",
+        "collateralVault": "0",
+        "walletJLP": "0",
+        "cashPYUSD": "0",
+        "cashUSDC": "0",
+        "cashMain": "0",
+        "vaultPY": "0",
+        "vaultUS": "0",
+        "vaultMain": "0",
+        "queuePY": "0",
+        "queueUS": "0",
+        "queueMain": "0",
+        "feesMain": "0",
+        "feesUS": "0",
+        "feesPY": "0",
+        "reservePYDebtSf": "0",
+        "reserveUSDebtSf": "0",
+        "mainDebtSf": "0"
+      },
+      "health": {
+        "factor": 2.0597643298409674,
+        "marginUsd": 26942.11645524109,
+        "collateralUsd": 63047.35516164208
+      },
+      "postRates": {
+        "PYUSD": {
+          "utilization": 1.000008462328684,
+          "apr": 0.1075,
+          "apy": 0.11349086074653611
+        },
+        "USDC": {
+          "utilization": 0.9245144441768669,
+          "apr": 0.049387824355073544,
+          "apy": 0.05062773076107989
+        }
+      },
+      "trace": [
+        "Program log: Instruction: FlashBorrowReserveLiquidity",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshObligation",
+        "Program log: Instruction: RepayObligationLiquidityV2",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: RedeemReserveCollateral",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: FlashRepayReserveLiquidity",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshObligation",
+        "Program log: Instruction: BorrowObligationLiquidityV2",
+        "Program log: RefreshObligationFarmsForReserve Debt",
+        "Program log: RefreshObligationFarmsForReserve amount 15968856646 slot 481894479",
+        "Program log: Instruction: SetStakeDelegated",
+        "Program log: Error: insufficient funds"
+      ],
+      "writable": [
+        "38TeU3kLgJdWa4F2r6p32BRWtok1JergWDeK2KnLbQ7k",
+        "DSBSkpV4kQGEdMnrhXZzxc3q4bHtKjQZhyLEU6W7f264",
+        "2etghZRGeVjghew5CiBoyJGi8VpcMz2iFhEBCiUGAvPP",
+        "FybB7N2yL9GYBhRjHs2EG6uf5XCGgTtB7uW7nqczrN3i",
+        "DUtkVNsrMpmKyHM3jdxZGuA9doqVh5bnKFPKAesC49TK",
+        "9iDEwZsawJAyDHqRREc5ioZTCToKsUAJKKYzpu2oA1kW",
+        "CkSSEfYMfZrDBmN9E6ErSd3X5v5JgFzwEheSjc71hmpY",
+        "FswUCVjvfAuzHCgPDF95eLKscGsLHyJmD6hzkhq26CLe",
+        "DdTmCCjv7zHRD1hJv3E8bpnSEQBzdKkzB1j9ApXX5QoP",
+        "5aeoJKE5beaV8uJJnWRbGYxRTRrZCJi4mGgmK8yPE1wr",
+        "FboVKpN3Wbxn2h2BA6YcT43ae4pR4kRmCjDeYVr83z77",
+        "Ga4rZytCpq1unD4DbEJ5bkHeUz9g3oh9AAFEi6vSauXp",
+        "GENey8es3EgGiNTM8H8gzA3vf98haQF8LHiYFyErjgrv",
+        "rywFxeqHfCWL5iGq9cDxutwiiR2TabZgzv8aRM1Lceq",
+        "B7nzBEuViVtaQN8iEhhtBY4gQSxBY38ms31DUWUx1bza",
+        "2gc9Dm1eB6UgVYFBUN9bWks6Kes9PbWSaPaa9DqyvEiN",
+        "Gm2itCNPBpBSSrgCA194pmErjwHAFVpvBBFvpdTF5LuJ",
+        "BcLJRx7GbyX2Jj8RFpYDnEE47Tm36wSskLnm7ALarEC1"
+      ]
+    },
+    "veto": {
+      "noOverlapPriceRejected": true,
+      "reason": "No overlap · floor 16506596128 > ceiling 15987201905",
+      "original": {
+        "received": "2026-12-15T17:14:16.995630+00:00",
+        "amount": "16001",
+        "usd": 0.999626,
+        "value": "15995.015626",
+        "minimum": "16000",
+        "rejection": "Below hard USD floor"
+      }
+    }
+  },
+  "seeded": {
+    "stats": {
+      "utilization": 0.9911688482189799,
+      "cash": "9917000000",
+      "collateral": "20000000000",
+      "debt": "16109286211",
+      "oracleJLP": 3.152367758082104
+    },
+    "terms": {
+      "opportunityApy": 0.06,
+      "waitHours": 72,
+      "free": "9917000000",
+      "collateralUnits": "20000000000",
+      "residualDebt": "109286211",
+      "maxLtv": 0.7,
+      "maxDebtUsd": "16000000000",
+      "maxNewDebt": "16000000000",
+      "protocolLimit": "52858920221",
+      "oldApy": 0.1036388322659477,
+      "newApy": 0.05100023483128102,
+      "lenderFee": "10000",
+      "borrowerFee": "0"
+    },
+    "usReserve": {
+      "borrowedAmountSf": "16068476656618322359372941067377",
+      "totalSf": "17380449551466711688036960911156",
+      "curve": [
+        {
+          "utilizationRateBps": 0,
+          "borrowRateBps": 119
+        },
+        {
+          "utilizationRateBps": 9000,
+          "borrowRateBps": 412
+        },
+        {
+          "utilizationRateBps": 9500,
+          "borrowRateBps": 579
+        },
+        {
+          "utilizationRateBps": 10000,
+          "borrowRateBps": 1075
+        },
+        {
+          "utilizationRateBps": 10000,
+          "borrowRateBps": 1075
+        },
+        {
+          "utilizationRateBps": 10000,
+          "borrowRateBps": 1075
+        },
+        {
+          "utilizationRateBps": 10000,
+          "borrowRateBps": 1075
+        },
+        {
+          "utilizationRateBps": 10000,
+          "borrowRateBps": 1075
+        },
+        {
+          "utilizationRateBps": 10000,
+          "borrowRateBps": 1075
+        },
+        {
+          "utilizationRateBps": 10000,
+          "borrowRateBps": 1075
+        },
+        {
+          "utilizationRateBps": 10000,
+          "borrowRateBps": 1075
+        }
+      ]
+    },
+    "defaultU": "15968856646",
+    "ordinary": {
+      "mode": "seeded",
+      "initialHash": "ac9268f77930fa1b09d07a6f5d37efcbc44f5d77156a31b1ac5e8ec70e127efa",
+      "ordinaryRedeemError": "InsufficientLiquidity",
+      "log": "Program log: AnchorError thrown in programs/klend/src/state/reserve.rs:1053. Error Code: InsufficientLiquidity. Error Number: 6008. Error Message: Insufficient liquidity available.",
+      "code": 6008,
+      "cash": "9917000000",
+      "amount": "16000000000"
+    },
+    "control": {
+      "mode": "seeded",
+      "initialHash": "ac9268f77930fa1b09d07a6f5d37efcbc44f5d77156a31b1ac5e8ec70e127efa",
+      "ordinaryRedeemError": null,
+      "amount": "4000000000",
+      "received": "4000000000"
+    },
+    "flash": {
+      "mode": "seeded",
+      "method": "flash",
+      "slot": 481894479,
+      "snapshotHash": "7d65ec3c34eaf320fe6825d253afbefe22ac8d5216710fe9d406a65307e945b9",
+      "initialHash": "ac9268f77930fa1b09d07a6f5d37efcbc44f5d77156a31b1ac5e8ec70e127efa",
+      "messageHash": "1d902c51a59e4158ef59669766067cf4062894709e98643eac043157fe4d586c",
+      "commitment": "06147bdb3de292fc2ca862ebc41c11f427b0a63f1d21c32953c40ebf799d3e59",
+      "transactionBase64": "At5ni/TDypax4OEq4FPbgzzSt5zhxrF7JMOKcQSNoe0RyE1TY4rSDpxtXcPo+GFMAlQoQ9itYyH52u2LDZzqjAqj740MlDZhCu6tjRztpWDZdB3GuTxr98FiJhtWopgHhJIT4LgX9VRzy7QjZ2vqMbSV/v/sxtzHFRdC4ytBnZoGgAIBCBAfoJF2V3ugttfTTbF3UTE91FS/BwsyCnTPITlofsIFYxtzlDVVJUmpASJOGgQV6yYCXmeIPyOlMEsz//rhZJPduL+Sjgc9MJJGMSF0lXIBLx/spAoQ6sT4Qfkqk8kOR3kYkJ3esa56VPHoY5ktCk9Wy6w6+xxhe/TjUVYPNlqEft6CyIWClBSbBew+MkYMh0oMdnNfmdv4haahCkpA41ApuXFwTD+fyWZk1vo2Pz8Xfhc/5YaDfUvIUoSkEbGicj6BbCYXzFveNsts9AQCixP25Xc1cOD++gbbkeRX+ImdQ66RSmCGdHez2GQszH9AzBhvu5ONtsNgOkkmNE7LDdu1AwZGb+UhFzL/7K26csOb57yM5bvF9xJrLEObOkAAAAAEsqyxEljM42gsQYuocv89+RECcS8VrxK2vmmzQ1sACHoo6fT2sbRZ+3pnz11iUH7iaDbqdPSoWOWoQDUII1OKBt324e51j94YQl285GzN2rYa/E2DuQ0n/r35KNihi/wqy7rHSTbiUiI68uJLjWgBxwwON1pf6bQG+5rFmRObKtiwEBdj0+UfEm5hVt6F3oxhMFm4RGjQ2j/ooqIlHMcBBt324ddloZPZy+FGzut5rBy0he1fWzeROoz1hX7/AKkFSlNamSkhBk0k6HFg2jh8fDW13bySu4HkH6hAQQVEja7rrUp5b8wuFdxMYGG0Xtmzc/Jq38eYyn0tjMWBgnGODwgABQLAXBUACQwACiEYGxkCGgkJHAsQh+c0pwc01MEAoKy5AwAAAAkGEB0JCQkMCALaiutPyRlmCQYRHQkJCR4IAtqK60/JGWYJBB0DERAIIYST5JfASFkJDgADHRAbEgILHAkJHw0REHSu1Uy0NdKQAKCsuQMAAAAJDAAdEB8bExIEAg4LHBDqdbV9uY7cHSSF6EYDAAAACQwACiEYGxkCGgkJHAsRuXUAy2D1tLoAoKy5AwAAAAEJBhAdCQkJDAgC2orrT8kZZgkGFB0JCQkMCALaiutPyRlmCQYRHQkJCR4IAtqK60/JGWYJBB0DERAIIYST5JfASFkJEAEDHR8UIBUWBQkOHAYXDREQoYCP9avHwgZGatG3AwAAAA8AQDA2MTQ3YmRiM2RlMjkyZmMyY2E4NjJlYmM0MWMxMWY0MjdiMGE2M2YxZDIxYzMyOTUzYzQwZWJmNzk5ZDNlNTkOBAUgBwEKDEZq0bcDAAAABgLrIaM7H8GGXCo5kdCjn4sSohL+NEk2Diw7ZMeQohFj+QgjFCUnCgwNEQYkBAETAgvT8m8ktJYT833e99Rg2MgAw63g5/ziJTmz83WheRGaXgPTUDcBAg==",
+      "topLevel": [
+        {
+          "index": 0,
+          "program": "ComputeBudget111111111111111111111111111111",
+          "discriminator": "02c05c1500"
+        },
+        {
+          "index": 1,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "87e734a70734d4c1"
+        },
+        {
+          "index": 2,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 3,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 4,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "218493e497c04859"
+        },
+        {
+          "index": 5,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "74aed54cb435d290"
+        },
+        {
+          "index": 6,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "ea75b57db98edc1d"
+        },
+        {
+          "index": 7,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "b97500cb60f5b4ba"
+        },
+        {
+          "index": 8,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 9,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 10,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 11,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "218493e497c04859"
+        },
+        {
+          "index": 12,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "a1808ff5abc7c206"
+        },
+        {
+          "index": 13,
+          "program": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+          "discriminator": "3036313437626462"
+        },
+        {
+          "index": 14,
+          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "discriminator": "0c466ad1b7030000"
+        }
+      ],
+      "signature": "de678bf4c3ca96b1e0e12ae053db833cd2b79ce1c6b17b24c38a71048da1ed11c84d53638ad20e9c6d5dc3e8f8614c02542843d8ad6321f9daed8b0d9cea8c0a",
+      "txBytes": 1135,
+      "accounts": 34,
+      "computeUnits": 362915,
+      "feeLamports": 10000,
+      "flashFee": 0,
+      "flashExitSuccess": true,
+      "forcedLastTransferRollback": false,
+      "pre": {
+        "cPYUSD": "14162511352",
+        "claimValue": "16099999998",
+        "cSupply": "986873305743",
+        "lenderPYUSD": "0",
+        "lenderUSDC": "0",
+        "borrowerPYUSD": "0",
+        "borrowerUSDC": "0",
+        "debtPYUSD": "16109286211",
+        "debtUSDC": "0",
+        "collateralJLP": "20000000000",
+        "collateralVault": "8489137399337",
+        "walletJLP": "0",
+        "cashPYUSD": "9917000000",
+        "cashUSDC": "1138015507900",
+        "cashMain": "3334511527406",
+        "vaultPY": "9917000000",
+        "vaultUS": "1138116507977",
+        "vaultMain": "3334511527406",
+        "queuePY": "0",
+        "queueUS": "0",
+        "queueMain": "0",
+        "feesMain": "0",
+        "feesUS": "51474",
+        "feesPY": "0",
+        "reservePYDebtSf": "1282018790346939101418338387470",
+        "reserveUSDebtSf": "16068476656618322359372941067377",
+        "mainDebtSf": "25656020675084930344694031209512"
+      },
+      "post": {
+        "cPYUSD": "87965908",
+        "claimValue": "99999998",
+        "cSupply": "972798760299",
+        "lenderPYUSD": "0",
+        "lenderUSDC": "15968856646",
+        "borrowerPYUSD": "0",
+        "borrowerUSDC": "0",
+        "debtPYUSD": "109286211",
+        "debtUSDC": "15968856646",
+        "collateralJLP": "20000000000",
+        "collateralVault": "8489137399337",
+        "walletJLP": "0",
+        "cashPYUSD": "9917000000",
+        "cashUSDC": "1122046651254",
+        "cashMain": "3334511527406",
+        "vaultPY": "9917000000",
+        "vaultUS": "1122147651331",
+        "vaultMain": "3334511527406",
+        "queuePY": "0",
+        "queueUS": "0",
+        "queueMain": "0",
+        "feesMain": "0",
+        "feesUS": "51474",
+        "feesPY": "0",
+        "reservePYDebtSf": "1263572046273229549802338387470",
+        "reserveUSDebtSf": "16086887494849479727322743669873",
+        "mainDebtSf": "25656020675084930344694031209512"
+      },
+      "delta": {
+        "cPYUSD": "-14074545444",
+        "claimValue": "-16000000000",
+        "cSupply": "-14074545444",
+        "lenderPYUSD": "0",
+        "lenderUSDC": "15968856646",
+        "borrowerPYUSD": "0",
+        "borrowerUSDC": "0",
+        "debtPYUSD": "-16000000000",
+        "debtUSDC": "15968856646",
+        "collateralJLP": "0",
+        "collateralVault": "0",
+        "walletJLP": "0",
+        "cashPYUSD": "0",
+        "cashUSDC": "-15968856646",
+        "cashMain": "0",
+        "vaultPY": "0",
+        "vaultUS": "-15968856646",
+        "vaultMain": "0",
+        "queuePY": "0",
+        "queueUS": "0",
+        "queueMain": "0",
+        "feesMain": "0",
+        "feesUS": "0",
+        "feesPY": "0",
+        "reservePYDebtSf": "-18446744073709551616000000000",
+        "reserveUSDebtSf": "18410838231157367949802602496",
+        "mainDebtSf": "0"
+      },
+      "health": {
+        "factor": 3.3336452225204782,
+        "marginUsd": 36884.20690863221,
+        "collateralUsd": 63047.35516164208
+      },
+      "postRates": {
+        "PYUSD": {
+          "utilization": 0.9910410782709328,
+          "apr": 0.09861274964476538,
+          "apy": 0.1036388322659477
+        },
+        "USDC": {
+          "utilization": 0.925573728528324,
+          "apr": 0.0497416253284602,
+          "apy": 0.05099950963887647
+        }
+      },
+      "trace": [
+        "Program log: Instruction: FlashBorrowReserveLiquidity",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshObligation",
+        "Program log: Instruction: RepayObligationLiquidityV2",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: RedeemReserveCollateral",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: FlashRepayReserveLiquidity",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshObligation",
+        "Program log: Instruction: BorrowObligationLiquidityV2",
+        "Program log: RefreshObligationFarmsForReserve Debt",
+        "Program log: RefreshObligationFarmsForReserve amount 15968856646 slot 481894479",
+        "Program log: Instruction: SetStakeDelegated"
+      ],
+      "writable": [
+        "38TeU3kLgJdWa4F2r6p32BRWtok1JergWDeK2KnLbQ7k",
+        "DSBSkpV4kQGEdMnrhXZzxc3q4bHtKjQZhyLEU6W7f264",
+        "2etghZRGeVjghew5CiBoyJGi8VpcMz2iFhEBCiUGAvPP",
+        "FybB7N2yL9GYBhRjHs2EG6uf5XCGgTtB7uW7nqczrN3i",
+        "DUtkVNsrMpmKyHM3jdxZGuA9doqVh5bnKFPKAesC49TK",
+        "9iDEwZsawJAyDHqRREc5ioZTCToKsUAJKKYzpu2oA1kW",
+        "CkSSEfYMfZrDBmN9E6ErSd3X5v5JgFzwEheSjc71hmpY",
+        "FswUCVjvfAuzHCgPDF95eLKscGsLHyJmD6hzkhq26CLe",
+        "DdTmCCjv7zHRD1hJv3E8bpnSEQBzdKkzB1j9ApXX5QoP",
+        "5aeoJKE5beaV8uJJnWRbGYxRTRrZCJi4mGgmK8yPE1wr",
+        "FboVKpN3Wbxn2h2BA6YcT43ae4pR4kRmCjDeYVr83z77",
+        "Ga4rZytCpq1unD4DbEJ5bkHeUz9g3oh9AAFEi6vSauXp",
+        "GENey8es3EgGiNTM8H8gzA3vf98haQF8LHiYFyErjgrv",
+        "rywFxeqHfCWL5iGq9cDxutwiiR2TabZgzv8aRM1Lceq",
+        "B7nzBEuViVtaQN8iEhhtBY4gQSxBY38ms31DUWUx1bza",
+        "2gc9Dm1eB6UgVYFBUN9bWks6Kes9PbWSaPaa9DqyvEiN",
+        "Gm2itCNPBpBSSrgCA194pmErjwHAFVpvBBFvpdTF5LuJ",
+        "BcLJRx7GbyX2Jj8RFpYDnEE47Tm36wSskLnm7ALarEC1"
+      ]
+    },
+    "loop": {
+      "mode": "seeded",
+      "method": "loop",
+      "slot": 481894479,
+      "snapshotHash": "7d65ec3c34eaf320fe6825d253afbefe22ac8d5216710fe9d406a65307e945b9",
+      "initialHash": "ac9268f77930fa1b09d07a6f5d37efcbc44f5d77156a31b1ac5e8ec70e127efa",
+      "messageHash": "fcc9b954488895feea86de20b7a739d97ecb5232105afa455a94d3e5b1d076ae",
+      "commitment": "2a9a97a6cf60e2b61d8371ced22247f92b927af6df7a513d3b9dc78275ee0a9a",
+      "transactionBase64": "Ahzvn4QSQriXjCF3U18N0KzWrQNfVsk4aD0lHl3Mku/oEUfr/DiEAklk7q8VflWNgWZva7cqgc1WCojYsSUydA8yjPS5ff27NCGqRMyzyXljmZTBYp37x6A8TLBJX4VkJydE8OKK9dszUItQkR6HrF3Xld7wHmnzDijCl5+tXkcIgAIBBw8foJF2V3ugttfTTbF3UTE91FS/BwsyCnTPITlofsIFYxtzlDVVJUmpASJOGgQV6yYCXmeIPyOlMEsz//rhZJPd3oLIhYKUFJsF7D4yRgyHSgx2c1+Z2/iFpqEKSkDjUCm4v5KOBz0wkkYxIXSVcgEvH+ykChDqxPhB+SqTyQ5HeRiQnd6xrnpU8ehjmS0KT1bLrDr7HGF79ONRVg82WoR+uXFwTD+fyWZk1vo2Pz8Xfhc/5YaDfUvIUoSkEbGicj6BbCYXzFveNsts9AQCixP25Xc1cOD++gbbkeRX+ImdQ66RSmCGdHez2GQszH9AzBhvu5ONtsNgOkkmNE7LDdu1AwZGb+UhFzL/7K26csOb57yM5bvF9xJrLEObOkAAAAAEsqyxEljM42gsQYuocv89+RECcS8VrxK2vmmzQ1sACAbd9uHXZaGT2cvhRs7reawctIXtX1s3kTqM9YV+/wCpBt324e51j94YQl285GzN2rYa/E2DuQ0n/r35KNihi/wqy7rHSTbiUiI68uJLjWgBxwwON1pf6bQG+5rFmRObKtiwEBdj0+UfEm5hVt6F3oxhMFm4RGjQ2j/ooqIlHMcBBUpTWpkpIQZNJOhxYNo4fHw1td28kruB5B+oQEEFRI2u661KeW/MLhXcTGBhtF7Zs3Pyat/HmMp9LYzFgYJxjhIIAAUCwFwVAAkMABcPGBkQEQIDCgsaEOp1tX25jtwdkkJ0owEAAAAJBg8XCQkJDAgC2orrT8kZZgkGEhcJCQkbCALaiutPyRlmCQQXBBIPCCGEk+SXwEhZCQ4ABBcPGREDCxoJCRgNEhB0rtVMtDXSkABQ1twBAAAACQwAFw8YGRARAgMKCxoQ6nW1fbmO3B2SQnSjAQAAAAkGDxcJCQkMCALaiutPyRlmCQYSFwkJCRsIAtqK60/JGWYJBBcEEg8IIYST5JfASFkJDgAEFw8ZEQMLGgkJGA0SEHSu1Uy0NdKQAFDW3AEAAAAJBg8XCQkJDAgC2orrT8kZZgkGExcJCQkMCALaiutPyRlmCQYSFwkJCRsIAtqK60/JGWYJBBcEEg8IIYST5JfASFkJEAEEFxgTHBQVBQkKGgYWDRIQoYCP9avHwgZGatG3AwAAAA4AQDJhOWE5N2E2Y2Y2MGUyYjYxZDgzNzFjZWQyMjI0N2Y5MmI5MjdhZjZkZjdhNTEzZDNiOWRjNzgyNzVlZTBhOWEKBAUcBwEKDEZq0bcDAAAABgHrIaM7H8GGXCo5kdCjn4sSohL+NEk2Diw7ZMeQohFj+QgjJyUUCgwNEQYBAiQEEws=",
+      "topLevel": [
+        {
+          "index": 0,
+          "program": "ComputeBudget111111111111111111111111111111",
+          "discriminator": "02c05c1500"
+        },
+        {
+          "index": 1,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "ea75b57db98edc1d"
+        },
+        {
+          "index": 2,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 3,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 4,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "218493e497c04859"
+        },
+        {
+          "index": 5,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "74aed54cb435d290"
+        },
+        {
+          "index": 6,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "ea75b57db98edc1d"
+        },
+        {
+          "index": 7,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 8,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 9,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "218493e497c04859"
+        },
+        {
+          "index": 10,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "74aed54cb435d290"
+        },
+        {
+          "index": 11,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 12,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 13,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 14,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "218493e497c04859"
+        },
+        {
+          "index": 15,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "a1808ff5abc7c206"
+        },
+        {
+          "index": 16,
+          "program": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+          "discriminator": "3261396139376136"
+        },
+        {
+          "index": 17,
+          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "discriminator": "0c466ad1b7030000"
+        }
+      ],
+      "signature": "1cef9f841242b8978c2177535f0dd0acd6ad035f56c938683d251e5dcc92efe81147ebfc3884024964eeaf157e558d81666f6bb72a81cd560a88d8b12532740f",
+      "txBytes": 1115,
+      "accounts": 29,
+      "computeUnits": 453119,
+      "feeLamports": 10000,
+      "flashFee": 0,
+      "flashExitSuccess": false,
+      "forcedLastTransferRollback": false,
+      "pre": {
+        "cPYUSD": "14162511352",
+        "claimValue": "16099999998",
+        "cSupply": "986873305743",
+        "lenderPYUSD": "0",
+        "lenderUSDC": "0",
+        "borrowerPYUSD": "0",
+        "borrowerUSDC": "0",
+        "debtPYUSD": "16109286211",
+        "debtUSDC": "0",
+        "collateralJLP": "20000000000",
+        "collateralVault": "8489137399337",
+        "walletJLP": "0",
+        "cashPYUSD": "9917000000",
+        "cashUSDC": "1138015507900",
+        "cashMain": "3334511527406",
+        "vaultPY": "9917000000",
+        "vaultUS": "1138116507977",
+        "vaultMain": "3334511527406",
+        "queuePY": "0",
+        "queueUS": "0",
+        "queueMain": "0",
+        "feesMain": "0",
+        "feesUS": "51474",
+        "feesPY": "0",
+        "reservePYDebtSf": "1282018790346939101418338387470",
+        "reserveUSDebtSf": "16068476656618322359372941067377",
+        "mainDebtSf": "25656020675084930344694031209512"
+      },
+      "post": {
+        "cPYUSD": "87965908",
+        "claimValue": "99999998",
+        "cSupply": "972798760299",
+        "lenderPYUSD": "0",
+        "lenderUSDC": "15968856646",
+        "borrowerPYUSD": "0",
+        "borrowerUSDC": "0",
+        "debtPYUSD": "109286211",
+        "debtUSDC": "15968856646",
+        "collateralJLP": "20000000000",
+        "collateralVault": "8489137399337",
+        "walletJLP": "0",
+        "cashPYUSD": "9917000000",
+        "cashUSDC": "1122046651254",
+        "cashMain": "3334511527406",
+        "vaultPY": "9917000000",
+        "vaultUS": "1122147651331",
+        "vaultMain": "3334511527406",
+        "queuePY": "0",
+        "queueUS": "0",
+        "queueMain": "0",
+        "feesMain": "0",
+        "feesUS": "51474",
+        "feesPY": "0",
+        "reservePYDebtSf": "1263572046273229549802338387470",
+        "reserveUSDebtSf": "16086887494849479727322743669873",
+        "mainDebtSf": "25656020675084930344694031209512"
+      },
+      "delta": {
+        "cPYUSD": "-14074545444",
+        "claimValue": "-16000000000",
+        "cSupply": "-14074545444",
+        "lenderPYUSD": "0",
+        "lenderUSDC": "15968856646",
+        "borrowerPYUSD": "0",
+        "borrowerUSDC": "0",
+        "debtPYUSD": "-16000000000",
+        "debtUSDC": "15968856646",
+        "collateralJLP": "0",
+        "collateralVault": "0",
+        "walletJLP": "0",
+        "cashPYUSD": "0",
+        "cashUSDC": "-15968856646",
+        "cashMain": "0",
+        "vaultPY": "0",
+        "vaultUS": "-15968856646",
+        "vaultMain": "0",
+        "queuePY": "0",
+        "queueUS": "0",
+        "queueMain": "0",
+        "feesMain": "0",
+        "feesUS": "0",
+        "feesPY": "0",
+        "reservePYDebtSf": "-18446744073709551616000000000",
+        "reserveUSDebtSf": "18410838231157367949802602496",
+        "mainDebtSf": "0"
+      },
+      "health": {
+        "factor": 3.3336452225204782,
+        "marginUsd": 36884.20690863221,
+        "collateralUsd": 63047.35516164208
+      },
+      "postRates": {
+        "PYUSD": {
+          "utilization": 0.9910410782709328,
+          "apr": 0.09861274964476538,
+          "apy": 0.1036388322659477
+        },
+        "USDC": {
+          "utilization": 0.925573728528324,
+          "apr": 0.0497416253284602,
+          "apy": 0.05099950963887647
+        }
+      },
+      "trace": [
+        "Program log: Instruction: RedeemReserveCollateral",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshObligation",
+        "Program log: Instruction: RepayObligationLiquidityV2",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: RedeemReserveCollateral",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshObligation",
+        "Program log: Instruction: RepayObligationLiquidityV2",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshObligation",
+        "Program log: Instruction: BorrowObligationLiquidityV2",
+        "Program log: RefreshObligationFarmsForReserve Debt",
+        "Program log: RefreshObligationFarmsForReserve amount 15968856646 slot 481894479",
+        "Program log: Instruction: SetStakeDelegated"
+      ],
+      "writable": [
+        "38TeU3kLgJdWa4F2r6p32BRWtok1JergWDeK2KnLbQ7k",
+        "FybB7N2yL9GYBhRjHs2EG6uf5XCGgTtB7uW7nqczrN3i",
+        "DSBSkpV4kQGEdMnrhXZzxc3q4bHtKjQZhyLEU6W7f264",
+        "2etghZRGeVjghew5CiBoyJGi8VpcMz2iFhEBCiUGAvPP",
+        "DUtkVNsrMpmKyHM3jdxZGuA9doqVh5bnKFPKAesC49TK",
+        "9iDEwZsawJAyDHqRREc5ioZTCToKsUAJKKYzpu2oA1kW",
+        "CkSSEfYMfZrDBmN9E6ErSd3X5v5JgFzwEheSjc71hmpY",
+        "FswUCVjvfAuzHCgPDF95eLKscGsLHyJmD6hzkhq26CLe",
+        "FboVKpN3Wbxn2h2BA6YcT43ae4pR4kRmCjDeYVr83z77",
+        "5aeoJKE5beaV8uJJnWRbGYxRTRrZCJi4mGgmK8yPE1wr",
+        "DdTmCCjv7zHRD1hJv3E8bpnSEQBzdKkzB1j9ApXX5QoP",
+        "Ga4rZytCpq1unD4DbEJ5bkHeUz9g3oh9AAFEi6vSauXp",
+        "GENey8es3EgGiNTM8H8gzA3vf98haQF8LHiYFyErjgrv",
+        "rywFxeqHfCWL5iGq9cDxutwiiR2TabZgzv8aRM1Lceq",
+        "B7nzBEuViVtaQN8iEhhtBY4gQSxBY38ms31DUWUx1bza"
+      ]
+    },
+    "rollback": {
+      "mode": "seeded",
+      "method": "rollback",
+      "slot": 481894479,
+      "snapshotHash": "7d65ec3c34eaf320fe6825d253afbefe22ac8d5216710fe9d406a65307e945b9",
+      "initialHash": "ac9268f77930fa1b09d07a6f5d37efcbc44f5d77156a31b1ac5e8ec70e127efa",
+      "messageHash": "3bbf7f427369c61ae674aca4725dda525a0aaf2e773b82340902430d24cebb20",
+      "commitment": "e84494ccbf5ab19eca3c04a14116029acd66d9028d9672b0202820a3e9143480",
+      "transactionBase64": "AtjGAk1cy8PhZoeo1lFsXotT0sIi/qCr6Qxk3J2ia8t66JhrN5MhAlDwEco9VEjO+uNYRGTwZMUpk9/jMVXRJQYmf8DEQ+r+P+C4+jwYyAde5mL8ELhZVPzhG8F99ghRqGi9Xvk8NNs5Ph95KLTAKnc5aRNQoVXGqWtnPPI/2cABgAIBCBAfoJF2V3ugttfTTbF3UTE91FS/BwsyCnTPITlofsIFYxtzlDVVJUmpASJOGgQV6yYCXmeIPyOlMEsz//rhZJPduL+Sjgc9MJJGMSF0lXIBLx/spAoQ6sT4Qfkqk8kOR3kYkJ3esa56VPHoY5ktCk9Wy6w6+xxhe/TjUVYPNlqEft6CyIWClBSbBew+MkYMh0oMdnNfmdv4haahCkpA41ApuXFwTD+fyWZk1vo2Pz8Xfhc/5YaDfUvIUoSkEbGicj6BbCYXzFveNsts9AQCixP25Xc1cOD++gbbkeRX+ImdQ66RSmCGdHez2GQszH9AzBhvu5ONtsNgOkkmNE7LDdu1AwZGb+UhFzL/7K26csOb57yM5bvF9xJrLEObOkAAAAAEsqyxEljM42gsQYuocv89+RECcS8VrxK2vmmzQ1sACHoo6fT2sbRZ+3pnz11iUH7iaDbqdPSoWOWoQDUII1OKBt324e51j94YQl285GzN2rYa/E2DuQ0n/r35KNihi/wqy7rHSTbiUiI68uJLjWgBxwwON1pf6bQG+5rFmRObKtiwEBdj0+UfEm5hVt6F3oxhMFm4RGjQ2j/ooqIlHMcBBt324ddloZPZy+FGzut5rBy0he1fWzeROoz1hX7/AKkFSlNamSkhBk0k6HFg2jh8fDW13bySu4HkH6hAQQVEja7rrUp5b8wuFdxMYGG0Xtmzc/Jq38eYyn0tjMWBgnGODwgABQLAXBUACQwACiEYGxkCGgkJHAsQh+c0pwc01MEAoKy5AwAAAAkGEB0JCQkMCALaiutPyRlmCQYRHQkJCR4IAtqK60/JGWYJBB0DERAIIYST5JfASFkJDgADHRAbEgILHAkJHw0REHSu1Uy0NdKQAKCsuQMAAAAJDAAdEB8bExIEAg4LHBDqdbV9uY7cHSSF6EYDAAAACQwACiEYGxkCGgkJHAsRuXUAy2D1tLoAoKy5AwAAAAEJBhAdCQkJDAgC2orrT8kZZgkGFB0JCQkMCALaiutPyRlmCQYRHQkJCR4IAtqK60/JGWYJBB0DERAIIYST5JfASFkJEAEDHR8UIBUWBQkOHAYXDREQoYCP9avHwgZGatG3AwAAAA8AQGU4NDQ5NGNjYmY1YWIxOWVjYTNjMDRhMTQxMTYwMjlhY2Q2NmQ5MDI4ZDk2NzJiMDIwMjgyMGEzZTkxNDM0ODAOBAUgBwEKDEdq0bcDAAAABgLrIaM7H8GGXCo5kdCjn4sSohL+NEk2Diw7ZMeQohFj+QgjFCUnCgwNEQYkBAETAgvT8m8ktJYT833e99Rg2MgAw63g5/ziJTmz83WheRGaXgPTUDcBAg==",
+      "topLevel": [
+        {
+          "index": 0,
+          "program": "ComputeBudget111111111111111111111111111111",
+          "discriminator": "02c05c1500"
+        },
+        {
+          "index": 1,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "87e734a70734d4c1"
+        },
+        {
+          "index": 2,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 3,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 4,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "218493e497c04859"
+        },
+        {
+          "index": 5,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "74aed54cb435d290"
+        },
+        {
+          "index": 6,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "ea75b57db98edc1d"
+        },
+        {
+          "index": 7,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "b97500cb60f5b4ba"
+        },
+        {
+          "index": 8,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 9,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 10,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "02da8aeb4fc91966"
+        },
+        {
+          "index": 11,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "218493e497c04859"
+        },
+        {
+          "index": 12,
+          "program": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+          "discriminator": "a1808ff5abc7c206"
+        },
+        {
+          "index": 13,
+          "program": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+          "discriminator": "6538343439346363"
+        },
+        {
+          "index": 14,
+          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "discriminator": "0c476ad1b7030000"
+        }
+      ],
+      "signature": "d8c6024d5ccbc3e16687a8d6516c5e8b53d2c222fea0abe90c64dc9da26bcb7ae8986b3793210250f011ca3d5448cefae3584464f064c52993dfe33155d12506",
+      "txBytes": 1135,
+      "accounts": 34,
+      "computeUnits": 363003,
+      "feeLamports": 10000,
+      "flashFee": 0,
+      "flashExitSuccess": false,
+      "forcedLastTransferRollback": true,
+      "pre": {
+        "cPYUSD": "14162511352",
+        "claimValue": "16099999998",
+        "cSupply": "986873305743",
+        "lenderPYUSD": "0",
+        "lenderUSDC": "0",
+        "borrowerPYUSD": "0",
+        "borrowerUSDC": "0",
+        "debtPYUSD": "16109286211",
+        "debtUSDC": "0",
+        "collateralJLP": "20000000000",
+        "collateralVault": "8489137399337",
+        "walletJLP": "0",
+        "cashPYUSD": "9917000000",
+        "cashUSDC": "1138015507900",
+        "cashMain": "3334511527406",
+        "vaultPY": "9917000000",
+        "vaultUS": "1138116507977",
+        "vaultMain": "3334511527406",
+        "queuePY": "0",
+        "queueUS": "0",
+        "queueMain": "0",
+        "feesMain": "0",
+        "feesUS": "51474",
+        "feesPY": "0",
+        "reservePYDebtSf": "1282018790346939101418338387470",
+        "reserveUSDebtSf": "16068476656618322359372941067377",
+        "mainDebtSf": "25656020675084930344694031209512"
+      },
+      "post": {
+        "cPYUSD": "14162511352",
+        "claimValue": "16099999998",
+        "cSupply": "986873305743",
+        "lenderPYUSD": "0",
+        "lenderUSDC": "0",
+        "borrowerPYUSD": "0",
+        "borrowerUSDC": "0",
+        "debtPYUSD": "16109286211",
+        "debtUSDC": "0",
+        "collateralJLP": "20000000000",
+        "collateralVault": "8489137399337",
+        "walletJLP": "0",
+        "cashPYUSD": "9917000000",
+        "cashUSDC": "1138015507900",
+        "cashMain": "3334511527406",
+        "vaultPY": "9917000000",
+        "vaultUS": "1138116507977",
+        "vaultMain": "3334511527406",
+        "queuePY": "0",
+        "queueUS": "0",
+        "queueMain": "0",
+        "feesMain": "0",
+        "feesUS": "51474",
+        "feesPY": "0",
+        "reservePYDebtSf": "1282018790346939101418338387470",
+        "reserveUSDebtSf": "16068476656618322359372941067377",
+        "mainDebtSf": "25656020675084930344694031209512"
+      },
+      "delta": {
+        "cPYUSD": "0",
+        "claimValue": "0",
+        "cSupply": "0",
+        "lenderPYUSD": "0",
+        "lenderUSDC": "0",
+        "borrowerPYUSD": "0",
+        "borrowerUSDC": "0",
+        "debtPYUSD": "0",
+        "debtUSDC": "0",
+        "collateralJLP": "0",
+        "collateralVault": "0",
+        "walletJLP": "0",
+        "cashPYUSD": "0",
+        "cashUSDC": "0",
+        "cashMain": "0",
+        "vaultPY": "0",
+        "vaultUS": "0",
+        "vaultMain": "0",
+        "queuePY": "0",
+        "queueUS": "0",
+        "queueMain": "0",
+        "feesMain": "0",
+        "feesUS": "0",
+        "feesPY": "0",
+        "reservePYDebtSf": "0",
+        "reserveUSDebtSf": "0",
+        "mainDebtSf": "0"
+      },
+      "health": {
+        "factor": 3.3277710305403936,
+        "marginUsd": 36855.830258951086,
+        "collateralUsd": 63047.35516164208
+      },
+      "postRates": {
+        "PYUSD": {
+          "utilization": 0.9911688482189799,
+          "apr": 0.098739497433228,
+          "apy": 0.10377872491255338
+        },
+        "USDC": {
+          "utilization": 0.9245144441768669,
+          "apr": 0.049387824355073544,
+          "apy": 0.05062773076107989
+        }
+      },
+      "trace": [
+        "Program log: Instruction: FlashBorrowReserveLiquidity",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshObligation",
+        "Program log: Instruction: RepayObligationLiquidityV2",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: RedeemReserveCollateral",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: FlashRepayReserveLiquidity",
+        "Program log: Instruction: TransferChecked",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshReserve",
+        "Program log: Instruction: RefreshObligation",
+        "Program log: Instruction: BorrowObligationLiquidityV2",
+        "Program log: RefreshObligationFarmsForReserve Debt",
+        "Program log: RefreshObligationFarmsForReserve amount 15968856646 slot 481894479",
+        "Program log: Instruction: SetStakeDelegated",
+        "Program log: Error: insufficient funds"
+      ],
+      "writable": [
+        "38TeU3kLgJdWa4F2r6p32BRWtok1JergWDeK2KnLbQ7k",
+        "DSBSkpV4kQGEdMnrhXZzxc3q4bHtKjQZhyLEU6W7f264",
+        "2etghZRGeVjghew5CiBoyJGi8VpcMz2iFhEBCiUGAvPP",
+        "FybB7N2yL9GYBhRjHs2EG6uf5XCGgTtB7uW7nqczrN3i",
+        "DUtkVNsrMpmKyHM3jdxZGuA9doqVh5bnKFPKAesC49TK",
+        "9iDEwZsawJAyDHqRREc5ioZTCToKsUAJKKYzpu2oA1kW",
+        "CkSSEfYMfZrDBmN9E6ErSd3X5v5JgFzwEheSjc71hmpY",
+        "FswUCVjvfAuzHCgPDF95eLKscGsLHyJmD6hzkhq26CLe",
+        "DdTmCCjv7zHRD1hJv3E8bpnSEQBzdKkzB1j9ApXX5QoP",
+        "5aeoJKE5beaV8uJJnWRbGYxRTRrZCJi4mGgmK8yPE1wr",
+        "FboVKpN3Wbxn2h2BA6YcT43ae4pR4kRmCjDeYVr83z77",
+        "Ga4rZytCpq1unD4DbEJ5bkHeUz9g3oh9AAFEi6vSauXp",
+        "GENey8es3EgGiNTM8H8gzA3vf98haQF8LHiYFyErjgrv",
+        "rywFxeqHfCWL5iGq9cDxutwiiR2TabZgzv8aRM1Lceq",
+        "B7nzBEuViVtaQN8iEhhtBY4gQSxBY38ms31DUWUx1bza",
+        "2gc9Dm1eB6UgVYFBUN9bWks6Kes9PbWSaPaa9DqyvEiN",
+        "Gm2itCNPBpBSSrgCA194pmErjwHAFVpvBBFvpdTF5LuJ",
+        "BcLJRx7GbyX2Jj8RFpYDnEE47Tm36wSskLnm7ALarEC1"
+      ]
+    },
+    "veto": {
+      "noOverlapPriceRejected": true,
+      "reason": "No overlap · floor 16506596128 > ceiling 15987201905",
+      "original": {
+        "received": "2026-12-15T17:14:16.995630+00:00",
+        "amount": "16001",
+        "usd": 0.999626,
+        "value": "15995.015626",
+        "minimum": "16000",
+        "rejection": "Below hard USD floor"
+      }
+    }
+  }
+}
